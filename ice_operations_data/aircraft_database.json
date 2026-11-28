@@ -897,8 +897,8 @@
       "AZA"
     ],
     "first_seen": "2026-02-10T15:47:36.824837",
-    "last_seen": "2026-11-21T15:29:35.415405",
-    "total_detections": 91,
+    "last_seen": "2026-11-28T20:38:13.212381",
+    "total_detections": 92,
     "is_charter": false,
     "operator": null
   },
@@ -1338,8 +1338,8 @@
       "AZA"
     ],
     "first_seen": "2026-02-11T00:04:26.637108",
-    "last_seen": "2026-11-23T21:47:37.618512",
-    "total_detections": 77,
+    "last_seen": "2026-11-28T20:38:13.212319",
+    "total_detections": 78,
     "is_charter": false,
     "operator": null
   },
@@ -1822,12 +1822,12 @@
       "NDU379"
     ],
     "airports_visited": [
-      "AZA",
-      "TUS"
+      "TUS",
+      "AZA"
     ],
     "first_seen": "2026-02-11T22:00:35.640742",
-    "last_seen": "2026-11-24T16:36:06.015811",
-    "total_detections": 99,
+    "last_seen": "2026-11-28T20:38:13.212385",
+    "total_detections": 100,
     "is_charter": false,
     "operator": null
   },
@@ -4975,8 +4975,8 @@
       "AZA"
     ],
     "first_seen": "2026-02-15T17:00:41.545535",
-    "last_seen": "2026-11-24T16:36:06.015806",
-    "total_detections": 98,
+    "last_seen": "2026-11-28T20:38:13.212376",
+    "total_detections": 99,
     "is_charter": false,
     "operator": null
   },
@@ -8565,24 +8565,25 @@
   "a170d9": {
     "icao24": "a170d9",
     "callsigns_seen": [
-      "AAY681",
-      "AAY746",
-      "AAY656",
-      "AAY671",
       "AAY657",
-      "Unknown",
-      "AAY2275",
+      "AAY671",
+      "AAY746",
       "AAY691",
       "AAY2276",
       "AAY2270",
-      "AAY751"
+      "AAY681",
+      "AAY2363",
+      "AAY751",
+      "AAY2275",
+      "AAY656",
+      "Unknown"
     ],
     "airports_visited": [
       "AZA"
     ],
     "first_seen": "2026-02-20T14:31:56.112904",
-    "last_seen": "2026-11-24T05:38:58.767094",
-    "total_detections": 11,
+    "last_seen": "2026-11-28T20:38:13.212390",
+    "total_detections": 12,
     "is_charter": false,
     "operator": null
   },
@@ -21590,8 +21591,8 @@
       "AZA"
     ],
     "first_seen": "2026-03-01T20:45:39.928973",
-    "last_seen": "2026-09-25T15:37:15.665180",
-    "total_detections": 8,
+    "last_seen": "2026-11-28T20:38:13.212371",
+    "total_detections": 9,
     "is_charter": false,
     "operator": null
   },
@@ -33562,8 +33563,8 @@
       "BRO"
     ],
     "first_seen": "2026-03-13T14:34:20.611266",
-    "last_seen": "2026-03-21T13:14:31.864396",
-    "total_detections": 2,
+    "last_seen": "2026-11-28T20:38:14.504753",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -62543,14 +62544,15 @@
   "a8947e": {
     "icao24": "a8947e",
     "callsigns_seen": [
+      "DAL8929",
       "DAL8942"
     ],
     "airports_visited": [
       "SAT"
     ],
     "first_seen": "2026-04-27T04:03:38.228484",
-    "last_seen": "2026-04-27T04:03:38.228484",
-    "total_detections": 1,
+    "last_seen": "2026-11-28T20:38:14.046883",
+    "total_detections": 2,
     "is_charter": false,
     "operator": null
   },
@@ -96624,8 +96626,8 @@
       "TUS"
     ],
     "first_seen": "2026-11-23T21:47:40.887536",
-    "last_seen": "2026-11-23T21:47:40.887536",
-    "total_detections": 1,
+    "last_seen": "2026-11-28T20:38:16.112441",
+    "total_detections": 2,
     "is_charter": false,
     "operator": null
   },
@@ -96905,6 +96907,62 @@
     ],
     "first_seen": "2026-11-28T12:30:32.218618",
     "last_seen": "2026-11-28T12:30:32.218618",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "adf452": {
+    "icao24": "adf452",
+    "callsigns_seen": [
+      "N999CP"
+    ],
+    "airports_visited": [
+      "AZA"
+    ],
+    "first_seen": "2026-11-28T20:38:13.212364",
+    "last_seen": "2026-11-28T20:38:13.212364",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "a984bb": {
+    "icao24": "a984bb",
+    "callsigns_seen": [
+      "N712NV"
+    ],
+    "airports_visited": [
+      "AEX"
+    ],
+    "first_seen": "2026-11-28T20:38:13.649046",
+    "last_seen": "2026-11-28T20:38:13.649046",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "a9fec4": {
+    "icao24": "a9fec4",
+    "callsigns_seen": [
+      "ENY4040"
+    ],
+    "airports_visited": [
+      "HRL"
+    ],
+    "first_seen": "2026-11-28T20:38:15.282749",
+    "last_seen": "2026-11-28T20:38:15.282749",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "acf131": {
+    "icao24": "acf131",
+    "callsigns_seen": [
+      "DAL937"
+    ],
+    "airports_visited": [
+      "TUS"
+    ],
+    "first_seen": "2026-11-28T20:38:16.112485",
+    "last_seen": "2026-11-28T20:38:16.112485",
     "total_detections": 1,
     "is_charter": false,
     "operator": null
