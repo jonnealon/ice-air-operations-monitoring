@@ -19778,5 +19778,150 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-29T01:43:24.059031",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a43f7d",
+    "callsign": "FFT3283",
+    "latitude": 33.3014,
+    "longitude": -111.687,
+    "altitude_m": 1897.38,
+    "velocity_ms": 110.9,
+    "heading": 334.15,
+    "vertrate": -7.48,
+    "on_ground": false,
+    "distance_from_airport_km": 3.0974703740682568,
+    "bearing_from_airport": 256.75067764016126,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-29T01:43:24.059076",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a54db1",
+    "callsign": "OXF9610",
+    "latitude": 33.2926,
+    "longitude": -111.6068,
+    "altitude_m": 670.56,
+    "velocity_ms": 49.11,
+    "heading": 225.42,
+    "vertrate": -1.95,
+    "on_ground": false,
+    "distance_from_airport_km": 4.735700261963708,
+    "bearing_from_airport": 110.85669857116534,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-29T01:43:24.059084",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a1d242",
+    "callsign": "N21605",
+    "latitude": 33.3215,
+    "longitude": -111.6658,
+    "altitude_m": 518.16,
+    "velocity_ms": 41.48,
+    "heading": 316.01,
+    "vertrate": 3.25,
+    "on_ground": false,
+    "distance_from_airport_km": 1.8469911455381454,
+    "bearing_from_airport": 325.4256660309753,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-29T01:43:24.059090",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a2d147",
+    "callsign": "OXF5940",
+    "latitude": 33.3224,
+    "longitude": -111.6426,
+    "altitude_m": 800.1,
+    "velocity_ms": 49.22,
+    "heading": 131.19,
+    "vertrate": 0,
+    "on_ground": false,
+    "distance_from_airport_km": 1.960862559203534,
+    "bearing_from_airport": 34.25638183649113,
+    "projected_region": "EASTERN_EUROPE",
+    "potential_destinations": [
+      "Romania",
+      "Moldova",
+      "Ukraine"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:EASTERN_EUROPE",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-29T01:43:27.465008",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a9bb70",
+    "callsign": "SKW6341",
+    "latitude": 32.109,
+    "longitude": -110.931,
+    "altitude_m": 784.86,
+    "velocity_ms": 67.3,
+    "heading": 315.31,
+    "vertrate": -3.9,
+    "on_ground": false,
+    "distance_from_airport_km": 1.226769733974813,
+    "bearing_from_airport": 129.96866936107858,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
