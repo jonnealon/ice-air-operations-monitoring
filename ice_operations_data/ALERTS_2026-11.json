@@ -15382,5 +15382,182 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-30T00:31:45.041652",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "0d1068",
+    "callsign": "VIV678",
+    "latitude": 29.511,
+    "longitude": -98.4448,
+    "altitude_m": 320.04,
+    "velocity_ms": 66.69,
+    "heading": 311.56,
+    "vertrate": -3.58,
+    "on_ground": false,
+    "distance_from_airport_km": 3.4897527662414616,
+    "bearing_from_airport": 136.21281774822404,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-30T00:31:46.016380",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "c0488a",
+    "callsign": "FSY127",
+    "latitude": 31.7979,
+    "longitude": -106.2874,
+    "altitude_m": 1516.38,
+    "velocity_ms": 97.34,
+    "heading": 267.27,
+    "vertrate": -5.53,
+    "on_ground": false,
+    "distance_from_airport_km": 8.589754209893968,
+    "bearing_from_airport": 96.87821348208934,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-30T00:31:47.343463",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a2a823",
+    "callsign": "SKW3776",
+    "latitude": 32.115,
+    "longitude": -110.9356,
+    "altitude_m": null,
+    "velocity_ms": 9.77,
+    "heading": 315,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.5221519674863562,
+    "bearing_from_airport": 103.52173890429708,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-30T00:31:47.343500",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a28a94",
+    "callsign": "EPI864",
+    "latitude": 32.1044,
+    "longitude": -110.9466,
+    "altitude_m": 1021.08,
+    "velocity_ms": 49.09,
+    "heading": 326.98,
+    "vertrate": 0,
+    "on_ground": false,
+    "distance_from_airport_km": 1.4013568172648911,
+    "bearing_from_airport": 202.06983829298647,
+    "projected_region": "MEXICO_CENTRAL_AMERICA",
+    "potential_destinations": [
+      "Mexico",
+      "Guatemala",
+      "Honduras",
+      "El Salvador"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-30T00:31:47.343513",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "adf1ec",
+    "callsign": "N998SA",
+    "latitude": 32.1052,
+    "longitude": -110.9262,
+    "altitude_m": 975.36,
+    "velocity_ms": 100.42,
+    "heading": 133.75,
+    "vertrate": 12.68,
+    "on_ground": false,
+    "distance_from_airport_km": 1.8438736794255306,
+    "bearing_from_airport": 131.00302046806746,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-11-30T00:31:47.343523",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a6504e",
+    "callsign": "VAR506",
+    "latitude": 32.1244,
+    "longitude": -110.9491,
+    "altitude_m": 769.62,
+    "velocity_ms": 50.58,
+    "heading": 136.24,
+    "vertrate": -3.25,
+    "on_ground": false,
+    "distance_from_airport_km": 1.195280632774076,
+    "bearing_from_airport": 320.42753643458514,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
