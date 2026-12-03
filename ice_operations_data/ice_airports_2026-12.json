@@ -61,5 +61,89 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-03T11:48:14.284770",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "aca6c9",
+    "callsign": "WMN914",
+    "latitude": 33.3108,
+    "longitude": -111.6689,
+    "altitude_m": null,
+    "velocity_ms": 0,
+    "heading": 135,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.3767149908751481,
+    "bearing_from_airport": 284.0017189181624,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-03T11:48:15.417396",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a144e5",
+    "callsign": "FDX1416",
+    "latitude": 29.5337,
+    "longitude": -98.4568,
+    "altitude_m": null,
+    "velocity_ms": 3.34,
+    "heading": 78.75,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.2555051134800572,
+    "bearing_from_airport": 89.99679591990827,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-03T11:48:15.417427",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a42bd4",
+    "callsign": "UPS312",
+    "latitude": 29.5463,
+    "longitude": -98.4901,
+    "altitude_m": 304.8,
+    "velocity_ms": 76.17,
+    "heading": 131.44,
+    "vertrate": -4.23,
+    "on_ground": false,
+    "distance_from_airport_km": 2.4082605260765937,
+    "bearing_from_airport": 305.5100814717231,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
