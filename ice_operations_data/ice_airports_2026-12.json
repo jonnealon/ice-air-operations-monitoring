@@ -145,5 +145,29 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-04T07:26:13.514756",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "ae202b",
+    "callsign": "G72284",
+    "latitude": 31.7735,
+    "longitude": -106.4989,
+    "altitude_m": 1965.96,
+    "velocity_ms": 11.33,
+    "heading": 267.4,
+    "vertrate": -0.98,
+    "on_ground": false,
+    "distance_from_airport_km": 12.02032030137888,
+    "bearing_from_airport": 251.90355029179887,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [],
+    "is_alert": false
   }
 ]
