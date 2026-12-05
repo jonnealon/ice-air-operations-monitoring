@@ -767,5 +767,89 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-05T13:53:40.050749",
+    "airport_code": "AEX",
+    "airport_name": "Alexandria International",
+    "icao24": "a5b768",
+    "callsign": "AWI7143",
+    "latitude": 31.3178,
+    "longitude": -92.5418,
+    "altitude_m": 236.22,
+    "velocity_ms": 73.57,
+    "heading": 143.53,
+    "vertrate": 16.58,
+    "on_ground": false,
+    "distance_from_airport_km": 1.3080077880065406,
+    "bearing_from_airport": 144.55168560258073,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-05T13:53:42.571218",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a14da8",
+    "callsign": "AAL875",
+    "latitude": 32.1221,
+    "longitude": -110.9393,
+    "altitude_m": null,
+    "velocity_ms": 1.03,
+    "heading": 241.88,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.6849084774615304,
+    "bearing_from_airport": 13.493530024313657,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-05T13:53:42.571252",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a53006",
+    "callsign": "UAL2181",
+    "latitude": 32.1186,
+    "longitude": -110.9369,
+    "altitude_m": null,
+    "velocity_ms": 0,
+    "heading": 354.38,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.4749563289717499,
+    "bearing_from_airport": 54.2475089293406,
+    "projected_region": "AFRICA_WEST",
+    "potential_destinations": [
+      "Senegal",
+      "Guinea",
+      "Sierra Leone",
+      "Gambia"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_WEST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
