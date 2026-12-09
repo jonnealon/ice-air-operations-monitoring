@@ -2516,5 +2516,61 @@
     "unknown_callsign": false,
     "alerts": [],
     "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-09T05:17:08.197325",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a23465",
+    "callsign": "N241H",
+    "latitude": 33.2683,
+    "longitude": -111.6185,
+    "altitude_m": 1082.04,
+    "velocity_ms": 67,
+    "heading": 137.49,
+    "vertrate": 9.1,
+    "on_ground": false,
+    "distance_from_airport_km": 5.511504788905916,
+    "bearing_from_airport": 142.688053792041,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-09T05:17:10.721989",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a71efa",
+    "callsign": "AAL1095",
+    "latitude": 32.1124,
+    "longitude": -110.9325,
+    "altitude_m": null,
+    "velocity_ms": 13.38,
+    "heading": 315,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.8984792999653016,
+    "bearing_from_airport": 117.19776859053252,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
