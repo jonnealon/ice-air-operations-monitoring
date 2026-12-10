@@ -3125,5 +3125,60 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-10T08:24:46.006711",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "a7b8ad",
+    "callsign": "N597P",
+    "latitude": 31.7694,
+    "longitude": -106.4256,
+    "altitude_m": 1706.88,
+    "velocity_ms": 80.34,
+    "heading": 204.6,
+    "vertrate": 7.15,
+    "on_ground": false,
+    "distance_from_airport_km": 6.159212792816736,
+    "bearing_from_airport": 227.0791163278141,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [],
+    "is_alert": false
+  },
+  {
+    "timestamp": "2026-12-10T08:24:46.006789",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "ad7e14",
+    "callsign": "MAVEN77",
+    "latitude": 31.797,
+    "longitude": -106.287,
+    "altitude_m": 1455.42,
+    "velocity_ms": 63.38,
+    "heading": 273.26,
+    "vertrate": -3.25,
+    "on_ground": false,
+    "distance_from_airport_km": 8.639737198435428,
+    "bearing_from_airport": 97.50568309804629,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
   }
 ]
