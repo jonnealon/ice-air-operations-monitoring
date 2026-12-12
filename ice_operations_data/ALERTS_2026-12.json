@@ -2875,5 +2875,31 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-12T08:52:38.396027",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a2bccd",
+    "callsign": "ASI455",
+    "latitude": 32.1239,
+    "longitude": -110.9485,
+    "altitude_m": 807.72,
+    "velocity_ms": 32.01,
+    "heading": 135,
+    "vertrate": -1.3,
+    "on_ground": false,
+    "distance_from_airport_km": 1.1165940279409123,
+    "bearing_from_airport": 320.8439349945883,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
