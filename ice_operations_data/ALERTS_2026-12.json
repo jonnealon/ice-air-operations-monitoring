@@ -3052,5 +3052,83 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-13T13:57:15.983539",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a1b4b2",
+    "callsign": "AAY2310",
+    "latitude": 33.3068,
+    "longitude": -111.6638,
+    "altitude_m": null,
+    "velocity_ms": 5.92,
+    "heading": 129.38,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.8698381970144107,
+    "bearing_from_airport": 262.6710934294355,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-13T13:57:15.983584",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a19e68",
+    "callsign": "N203NV",
+    "latitude": 33.309,
+    "longitude": -111.6683,
+    "altitude_m": null,
+    "velocity_ms": 0,
+    "heading": 270,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.287086174802742,
+    "bearing_from_airport": 275.94398108826147,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-13T13:57:16.640081",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a399de",
+    "callsign": "DAL0998",
+    "latitude": 29.5207,
+    "longitude": -98.4574,
+    "altitude_m": 609.6,
+    "velocity_ms": 87.67,
+    "heading": 135.71,
+    "vertrate": 17.23,
+    "on_ground": false,
+    "distance_from_airport_km": 1.8752055611408525,
+    "bearing_from_airport": 140.3055480221169,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
