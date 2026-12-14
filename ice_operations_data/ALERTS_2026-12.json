@@ -3365,5 +3365,207 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-14T21:46:31.274901",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a8b920",
+    "callsign": "NDU661",
+    "latitude": 33.2938,
+    "longitude": -111.645,
+    "altitude_m": 426.72,
+    "velocity_ms": 32.38,
+    "heading": 315.64,
+    "vertrate": -2.6,
+    "on_ground": false,
+    "distance_from_airport_km": 1.7864967136317897,
+    "bearing_from_airport": 150.43766114234825,
+    "projected_region": "MEXICO_CENTRAL_AMERICA",
+    "potential_destinations": [
+      "Mexico",
+      "Guatemala",
+      "Honduras",
+      "El Salvador"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-14T21:46:31.274922",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "ab3d30",
+    "callsign": "NDU823",
+    "latitude": 33.2929,
+    "longitude": -111.6367,
+    "altitude_m": 434.34,
+    "velocity_ms": 43.33,
+    "heading": 312.59,
+    "vertrate": -2.28,
+    "on_ground": false,
+    "distance_from_airport_km": 2.337088013279036,
+    "bearing_from_airport": 135.0387695489519,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-14T21:46:32.240301",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "ac4237",
+    "callsign": "SWA9014",
+    "latitude": 29.5245,
+    "longitude": -98.4621,
+    "altitude_m": 259.08,
+    "velocity_ms": 72.84,
+    "heading": 312.14,
+    "vertrate": -3.9,
+    "on_ground": false,
+    "distance_from_airport_km": 1.263272665111221,
+    "bearing_from_airport": 143.9344803168088,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": true,
+    "operator_name": "iAero Group",
+    "unknown_callsign": false,
+    "alerts": [
+      "CHARTER_OPERATOR:iAero Group",
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-14T21:46:32.731756",
+    "airport_code": "BRO",
+    "airport_name": "Brownsville South Padre",
+    "icao24": "a2addf",
+    "callsign": "UCA4929",
+    "latitude": 25.9069,
+    "longitude": -97.4318,
+    "altitude_m": null,
+    "velocity_ms": 2.31,
+    "heading": 267.19,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.5891910027295952,
+    "bearing_from_airport": 271.0807708254767,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-14T21:46:34.643827",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a10308",
+    "callsign": "CXK243",
+    "latitude": 32.1018,
+    "longitude": -110.9227,
+    "altitude_m": 792.48,
+    "velocity_ms": 33.83,
+    "heading": 315.62,
+    "vertrate": -2.93,
+    "on_ground": false,
+    "distance_from_airport_km": 2.340830617868076,
+    "bearing_from_airport": 132.68767371538223,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-14T21:46:34.643861",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "abfb46",
+    "callsign": "AAL2920",
+    "latitude": 32.1075,
+    "longitude": -110.9293,
+    "altitude_m": 754.38,
+    "velocity_ms": 70.22,
+    "heading": 315.89,
+    "vertrate": -0.98,
+    "on_ground": false,
+    "distance_from_airport_km": 1.4564272582459739,
+    "bearing_from_airport": 130.94854017444584,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-14T21:46:34.643873",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a085a4",
+    "callsign": "UAL1239",
+    "latitude": 32.1058,
+    "longitude": -110.9248,
+    "altitude_m": null,
+    "velocity_ms": 1.8,
+    "heading": 135,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.9044010329604144,
+    "bearing_from_airport": 126.88884156634538,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
