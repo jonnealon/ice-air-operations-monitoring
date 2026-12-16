@@ -4539,5 +4539,29 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-16T07:32:18.020782",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a610c7",
+    "callsign": "N490H",
+    "latitude": 32.148,
+    "longitude": -110.9473,
+    "altitude_m": 883.92,
+    "velocity_ms": 39.35,
+    "heading": 168.69,
+    "vertrate": -1.3,
+    "on_ground": false,
+    "distance_from_airport_km": 3.5900943977464377,
+    "bearing_from_airport": 350.5073268763058,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [],
+    "is_alert": false
   }
 ]
