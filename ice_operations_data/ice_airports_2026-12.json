@@ -5311,5 +5311,56 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-17T06:21:34.577244",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a3a503",
+    "callsign": "DAL1508",
+    "latitude": 29.5249,
+    "longitude": -98.4625,
+    "altitude_m": 175.26,
+    "velocity_ms": 70.03,
+    "heading": 310.83,
+    "vertrate": -3.9,
+    "on_ground": false,
+    "distance_from_airport_km": 1.2046508034009118,
+    "bearing_from_airport": 144.17680310202076,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-17T06:21:35.422452",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "ae202b",
+    "callsign": "G72284",
+    "latitude": 31.7833,
+    "longitude": -106.4784,
+    "altitude_m": 1844.04,
+    "velocity_ms": 27.63,
+    "heading": 114.18,
+    "vertrate": 0.65,
+    "on_ground": false,
+    "distance_from_airport_km": 9.85351497623613,
+    "bearing_from_airport": 254.40974449736194,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [],
+    "is_alert": false
   }
 ]
