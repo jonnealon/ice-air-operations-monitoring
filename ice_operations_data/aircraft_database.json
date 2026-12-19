@@ -4760,17 +4760,19 @@
   "a129dc": {
     "icao24": "a129dc",
     "callsigns_seen": [
-      "AAL606",
+      "Unknown",
       "AAL1977",
+      "AAL606",
       "AAL2550"
     ],
     "airports_visited": [
       "ELP",
-      "SAT"
+      "SAT",
+      "TUS"
     ],
     "first_seen": "2026-02-15T05:12:07.528488",
-    "last_seen": "2026-02-22T15:14:02.321768",
-    "total_detections": 3,
+    "last_seen": "2026-12-19T13:25:31.996583",
+    "total_detections": 4,
     "is_charter": false,
     "operator": null
   },
@@ -95005,6 +95007,7 @@
   "a2d2f2": {
     "icao24": "a2d2f2",
     "callsigns_seen": [
+      "AAY703",
       "AAY3234",
       "AAY2266"
     ],
@@ -95012,8 +95015,8 @@
       "AZA"
     ],
     "first_seen": "2026-11-07T22:24:20.731360",
-    "last_seen": "2026-11-08T15:24:50.670161",
-    "total_detections": 2,
+    "last_seen": "2026-12-19T13:25:29.736245",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -98159,6 +98162,34 @@
     ],
     "first_seen": "2026-12-19T01:46:12.344008",
     "last_seen": "2026-12-19T01:46:12.344008",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "ae5289": {
+    "icao24": "ae5289",
+    "callsigns_seen": [
+      "GYPSY21"
+    ],
+    "airports_visited": [
+      "TUS"
+    ],
+    "first_seen": "2026-12-19T13:25:31.996616",
+    "last_seen": "2026-12-19T13:25:31.996616",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "a43ea6": {
+    "icao24": "a43ea6",
+    "callsigns_seen": [
+      "Unknown"
+    ],
+    "airports_visited": [
+      "TUS"
+    ],
+    "first_seen": "2026-12-19T13:25:31.996627",
+    "last_seen": "2026-12-19T13:25:31.996627",
     "total_detections": 1,
     "is_charter": false,
     "operator": null

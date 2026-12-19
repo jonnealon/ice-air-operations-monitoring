@@ -6041,5 +6041,122 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-19T13:25:29.736245",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a2d2f2",
+    "callsign": "AAY703",
+    "latitude": 33.309,
+    "longitude": -111.6683,
+    "altitude_m": null,
+    "velocity_ms": 0,
+    "heading": 270,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.287086174802742,
+    "bearing_from_airport": 275.94398108826147,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-19T13:25:31.996583",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a129dc",
+    "callsign": "Unknown",
+    "latitude": 32.1216,
+    "longitude": -110.9396,
+    "altitude_m": null,
+    "velocity_ms": 0,
+    "heading": 205.31,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.6245269829684179,
+    "bearing_from_airport": 12.16562456021569,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": true,
+    "alerts": [
+      "UNKNOWN_CALLSIGN",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-19T13:25:31.996616",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "ae5289",
+    "callsign": "GYPSY21",
+    "latitude": 32.1512,
+    "longitude": -110.8667,
+    "altitude_m": 845.82,
+    "velocity_ms": 48.11,
+    "heading": 318.47,
+    "vertrate": -1.63,
+    "on_ground": false,
+    "distance_from_airport_km": 7.998320384331758,
+    "bearing_from_airport": 60.82443607873711,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-19T13:25:31.996627",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a43ea6",
+    "callsign": "Unknown",
+    "latitude": 32.1187,
+    "longitude": -110.9357,
+    "altitude_m": null,
+    "velocity_ms": 0.19,
+    "heading": 306.56,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.5758184607912804,
+    "bearing_from_airport": 59.9188384927557,
+    "projected_region": "AFRICA_WEST",
+    "potential_destinations": [
+      "Senegal",
+      "Guinea",
+      "Sierra Leone",
+      "Gambia"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": true,
+    "alerts": [
+      "UNKNOWN_CALLSIGN",
+      "UNUSUAL_DESTINATION:AFRICA_WEST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
