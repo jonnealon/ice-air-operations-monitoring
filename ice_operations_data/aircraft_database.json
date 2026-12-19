@@ -1041,8 +1041,8 @@
       "AZA"
     ],
     "first_seen": "2026-02-10T19:43:45.906958",
-    "last_seen": "2026-11-30T22:44:45.205043",
-    "total_detections": 127,
+    "last_seen": "2026-12-19T17:44:05.698241",
+    "total_detections": 128,
     "is_charter": false,
     "operator": null
   },
@@ -2789,12 +2789,12 @@
       "Unknown"
     ],
     "airports_visited": [
-      "AZA",
-      "TUS"
+      "TUS",
+      "AZA"
     ],
     "first_seen": "2026-02-12T23:57:59.455792",
-    "last_seen": "2026-12-13T00:40:49.240091",
-    "total_detections": 115,
+    "last_seen": "2026-12-19T17:44:05.698264",
+    "total_detections": 116,
     "is_charter": false,
     "operator": null
   },
@@ -2823,8 +2823,8 @@
       "AZA"
     ],
     "first_seen": "2026-02-12T23:57:59.455816",
-    "last_seen": "2026-10-29T19:02:31.362428",
-    "total_detections": 101,
+    "last_seen": "2026-12-19T17:44:05.698269",
+    "total_detections": 102,
     "is_charter": false,
     "operator": null
   },
@@ -17849,14 +17849,16 @@
   "ab1971": {
     "icao24": "ab1971",
     "callsigns_seen": [
-      "AAL3125"
+      "AAL3125",
+      "AAL1977"
     ],
     "airports_visited": [
-      "TUS"
+      "TUS",
+      "SAT"
     ],
     "first_seen": "2026-02-26T23:50:13.616674",
-    "last_seen": "2026-02-26T23:50:13.616674",
-    "total_detections": 1,
+    "last_seen": "2026-12-19T17:44:06.539981",
+    "total_detections": 2,
     "is_charter": false,
     "operator": null
   },
@@ -36857,15 +36859,16 @@
   "a027ca": {
     "icao24": "a027ca",
     "callsigns_seen": [
-      "SKW5688",
-      "SKW5833"
+      "SKW5598",
+      "SKW5833",
+      "SKW5688"
     ],
     "airports_visited": [
       "TUS"
     ],
     "first_seen": "2026-03-15T22:51:06.002902",
-    "last_seen": "2026-03-16T06:00:05.042864",
-    "total_detections": 2,
+    "last_seen": "2026-12-19T17:44:08.155124",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -53923,14 +53926,15 @@
     "icao24": "a3df1e",
     "callsigns_seen": [
       "DAL2893",
+      "DAL1408",
       "DAL2009"
     ],
     "airports_visited": [
       "SAT"
     ],
     "first_seen": "2026-04-04T20:16:47.679029",
-    "last_seen": "2026-10-14T00:24:04.537980",
-    "total_detections": 2,
+    "last_seen": "2026-12-19T17:44:06.539946",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -79143,8 +79147,8 @@
       "AZA"
     ],
     "first_seen": "2026-08-09T19:08:29.734577",
-    "last_seen": "2026-12-17T22:36:13.956557",
-    "total_detections": 22,
+    "last_seen": "2026-12-19T17:44:05.698201",
+    "total_detections": 23,
     "is_charter": false,
     "operator": null
   },
@@ -79810,8 +79814,8 @@
       "TUS"
     ],
     "first_seen": "2026-08-12T14:10:18.131566",
-    "last_seen": "2026-10-25T18:28:19.079664",
-    "total_detections": 3,
+    "last_seen": "2026-12-19T17:44:08.155161",
+    "total_detections": 4,
     "is_charter": false,
     "operator": null
   },
@@ -88093,8 +88097,8 @@
       "TUS"
     ],
     "first_seen": "2026-09-03T18:09:41.537985",
-    "last_seen": "2026-11-03T23:34:19.220706",
-    "total_detections": 10,
+    "last_seen": "2026-12-19T17:44:08.155169",
+    "total_detections": 11,
     "is_charter": false,
     "operator": null
   },
@@ -95620,8 +95624,8 @@
       "AZA"
     ],
     "first_seen": "2026-11-13T18:13:02.323340",
-    "last_seen": "2026-11-30T22:44:45.205051",
-    "total_detections": 2,
+    "last_seen": "2026-12-19T17:44:05.698250",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -98190,6 +98194,20 @@
     ],
     "first_seen": "2026-12-19T13:25:31.996627",
     "last_seen": "2026-12-19T13:25:31.996627",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "aba4c6": {
+    "icao24": "aba4c6",
+    "callsigns_seen": [
+      "N8498P"
+    ],
+    "airports_visited": [
+      "AZA"
+    ],
+    "first_seen": "2026-12-19T17:44:05.698257",
+    "last_seen": "2026-12-19T17:44:05.698257",
     "total_detections": 1,
     "is_charter": false,
     "operator": null
