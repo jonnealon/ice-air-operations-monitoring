@@ -6830,5 +6830,158 @@
       "HIGH_PRIORITY:Charter+Unusual_Destination"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-20T02:36:50.093586",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a149f1",
+    "callsign": "AAL589",
+    "latitude": 33.3083,
+    "longitude": -111.6901,
+    "altitude_m": 1828.8,
+    "velocity_ms": 115.27,
+    "heading": 333.78,
+    "vertrate": -7.8,
+    "on_ground": false,
+    "distance_from_airport_km": 3.3029473107003975,
+    "bearing_from_airport": 270.9725737169249,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-20T02:36:50.441325",
+    "airport_code": "AEX",
+    "airport_name": "Alexandria International",
+    "icao24": "a0b57d",
+    "callsign": "N145CH",
+    "latitude": 31.3088,
+    "longitude": -92.451,
+    "altitude_m": 167.64,
+    "velocity_ms": 39.78,
+    "heading": 185.19,
+    "vertrate": 2.6,
+    "on_ground": false,
+    "distance_from_airport_km": 9.592764137051297,
+    "bearing_from_airport": 102.40184151909995,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-20T02:36:50.782065",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a36110",
+    "callsign": "ABX789",
+    "latitude": 29.5363,
+    "longitude": -98.4543,
+    "altitude_m": null,
+    "velocity_ms": 2.31,
+    "heading": 222.19,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.5245145082404923,
+    "bearing_from_airport": 79.08374700460843,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-20T02:36:52.624709",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "adc310",
+    "callsign": "N986ST",
+    "latitude": 32.1148,
+    "longitude": -110.9365,
+    "altitude_m": null,
+    "velocity_ms": 4.89,
+    "heading": 42.19,
+    "vertrate": null,
+    "on_ground": false,
+    "distance_from_airport_km": 0.4469951006053507,
+    "bearing_from_airport": 108.83237278513883,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-20T02:36:52.624749",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "ac04c2",
+    "callsign": "SKW5962",
+    "latitude": 32.1189,
+    "longitude": -110.9361,
+    "altitude_m": null,
+    "velocity_ms": 3.6,
+    "heading": 278.44,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.5557085522862165,
+    "bearing_from_airport": 55.99185742735892,
+    "projected_region": "AFRICA_WEST",
+    "potential_destinations": [
+      "Senegal",
+      "Guinea",
+      "Sierra Leone",
+      "Gambia"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_WEST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
