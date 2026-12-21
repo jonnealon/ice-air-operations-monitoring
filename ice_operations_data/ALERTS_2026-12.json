@@ -7856,5 +7856,88 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-21T17:00:37.047312",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "ab3979",
+    "callsign": "NDU822",
+    "latitude": 33.3192,
+    "longitude": -111.6678,
+    "altitude_m": 457.2,
+    "velocity_ms": 29.47,
+    "heading": 134.29,
+    "vertrate": -2.28,
+    "on_ground": false,
+    "distance_from_airport_km": 1.767336978428164,
+    "bearing_from_airport": 315.730120683072,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-21T17:00:37.759230",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "ac06f5",
+    "callsign": "UAL1371",
+    "latitude": 29.549,
+    "longitude": -98.4936,
+    "altitude_m": 289.56,
+    "velocity_ms": 69.59,
+    "heading": 131.7,
+    "vertrate": -3.58,
+    "on_ground": false,
+    "distance_from_airport_km": 2.857885516083815,
+    "bearing_from_airport": 306.46716158170824,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-21T17:00:39.666651",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a9d659",
+    "callsign": "N733BR",
+    "latitude": 32.111,
+    "longitude": -110.9333,
+    "altitude_m": 845.82,
+    "velocity_ms": 37.83,
+    "heading": 135,
+    "vertrate": 4.23,
+    "on_ground": false,
+    "distance_from_airport_km": 0.9189729099868154,
+    "bearing_from_airport": 128.02279886161477,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
