@@ -7799,5 +7799,62 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-21T07:27:30.187389",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a4c891",
+    "callsign": "N407VV",
+    "latitude": 33.316,
+    "longitude": -111.645,
+    "altitude_m": 609.6,
+    "velocity_ms": 59.78,
+    "heading": 254.53,
+    "vertrate": 0.65,
+    "on_ground": false,
+    "distance_from_airport_km": 1.266932732159301,
+    "bearing_from_airport": 44.07119642573167,
+    "projected_region": "EASTERN_EUROPE",
+    "potential_destinations": [
+      "Romania",
+      "Moldova",
+      "Ukraine"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:EASTERN_EUROPE",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-21T07:27:32.151580",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "ab485e",
+    "callsign": "AAL3058",
+    "latitude": 32.1208,
+    "longitude": -110.9409,
+    "altitude_m": null,
+    "velocity_ms": 5.14,
+    "heading": 351.56,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.5217847029541889,
+    "bearing_from_airport": 1.0323447435856679,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
