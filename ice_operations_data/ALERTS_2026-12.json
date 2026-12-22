@@ -8399,5 +8399,100 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-22T12:14:12.121045",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a46488",
+    "callsign": "UPS312",
+    "latitude": 29.5356,
+    "longitude": -98.4552,
+    "altitude_m": null,
+    "velocity_ms": 4.37,
+    "heading": 42.19,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.4257138852298201,
+    "bearing_from_airport": 81.48957465387133,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-22T12:14:12.121096",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a0ae57",
+    "callsign": "FDX1188",
+    "latitude": 29.5398,
+    "longitude": -98.452,
+    "altitude_m": null,
+    "velocity_ms": 1.8,
+    "heading": 39.38,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.847616708755101,
+    "bearing_from_airport": 68.49681619584692,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-22T12:14:12.121108",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a771af",
+    "callsign": "AAL2342",
+    "latitude": 29.561,
+    "longitude": -98.3406,
+    "altitude_m": 1790.7,
+    "velocity_ms": 155.4,
+    "heading": 358.67,
+    "vertrate": 14.63,
+    "on_ground": false,
+    "distance_from_airport_km": 12.840480654846811,
+    "bearing_from_airport": 76.31604325509602,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
   }
 ]
