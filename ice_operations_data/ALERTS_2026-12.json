@@ -9096,5 +9096,118 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T22:21:11.508043",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "0d0cb0",
+    "callsign": "VIV164",
+    "latitude": 29.5252,
+    "longitude": -98.463,
+    "altitude_m": 274.32,
+    "velocity_ms": 62.72,
+    "heading": 311.01,
+    "vertrate": -2.93,
+    "on_ground": false,
+    "distance_from_airport_km": 1.149556855010981,
+    "bearing_from_airport": 145.15724320192834,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T22:21:11.508055",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "ace19a",
+    "callsign": "SWA605",
+    "latitude": 29.5177,
+    "longitude": -98.4535,
+    "altitude_m": 327.66,
+    "velocity_ms": 66.35,
+    "heading": 311.23,
+    "vertrate": -4.23,
+    "on_ground": false,
+    "distance_from_airport_km": 2.373249657190475,
+    "bearing_from_airport": 138.44060686370085,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": true,
+    "operator_name": "iAero Group",
+    "unknown_callsign": false,
+    "alerts": [
+      "CHARTER_OPERATOR:iAero Group",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T22:21:11.928477",
+    "airport_code": "BRO",
+    "airport_name": "Brownsville South Padre",
+    "icao24": "aa1ac4",
+    "callsign": "Unknown",
+    "latitude": 25.9045,
+    "longitude": -97.4308,
+    "altitude_m": null,
+    "velocity_ms": 4.12,
+    "heading": 185.62,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.5518470046279411,
+    "bearing_from_airport": 242.4444669902283,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": true,
+    "alerts": [
+      "UNKNOWN_CALLSIGN",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T22:21:11.928510",
+    "airport_code": "BRO",
+    "airport_name": "Brownsville South Padre",
+    "icao24": "a9ecda",
+    "callsign": "N739DW",
+    "latitude": 25.8962,
+    "longitude": -97.4039,
+    "altitude_m": 259.08,
+    "velocity_ms": 58.68,
+    "heading": 211.74,
+    "vertrate": -5.53,
+    "on_ground": false,
+    "distance_from_airport_km": 2.4918688773391837,
+    "bearing_from_airport": 118.16974388473199,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
