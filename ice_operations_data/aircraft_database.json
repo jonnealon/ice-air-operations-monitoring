@@ -27044,20 +27044,21 @@
   "a200ba": {
     "icao24": "a200ba",
     "callsigns_seen": [
-      "SWA1863",
-      "SWA1851",
+      "SWA4302",
       "SWA104",
+      "SWA1863",
+      "SWA1088",
       "SWA2021",
-      "SWA1088"
+      "SWA1851"
     ],
     "airports_visited": [
-      "TUS",
       "SAT",
+      "TUS",
       "AZA"
     ],
     "first_seen": "2026-03-07T06:24:00.283179",
-    "last_seen": "2026-11-30T22:44:46.136292",
-    "total_detections": 5,
+    "last_seen": "2026-12-23T17:45:35.732608",
+    "total_detections": 6,
     "is_charter": true,
     "operator": "iAero Group"
   },
@@ -28164,8 +28165,8 @@
       "SAT"
     ],
     "first_seen": "2026-03-08T05:04:24.286177",
-    "last_seen": "2026-03-08T17:44:32.501787",
-    "total_detections": 2,
+    "last_seen": "2026-12-23T17:45:33.754961",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -38236,11 +38237,12 @@
       "N115ES"
     ],
     "airports_visited": [
-      "SAT"
+      "SAT",
+      "BRO"
     ],
     "first_seen": "2026-03-17T14:11:18.625624",
-    "last_seen": "2026-03-17T14:11:18.625624",
-    "total_detections": 1,
+    "last_seen": "2026-12-23T17:45:34.186504",
+    "total_detections": 2,
     "is_charter": false,
     "operator": null
   },
@@ -78802,8 +78804,8 @@
       "AZA"
     ],
     "first_seen": "2026-08-08T15:16:48.816777",
-    "last_seen": "2026-12-21T17:00:37.047312",
-    "total_detections": 11,
+    "last_seen": "2026-12-23T17:45:32.941424",
+    "total_detections": 12,
     "is_charter": false,
     "operator": null
   },
@@ -91895,8 +91897,8 @@
       "AZA"
     ],
     "first_seen": "2026-10-07T02:30:12.865988",
-    "last_seen": "2026-11-08T23:14:26.000775",
-    "total_detections": 10,
+    "last_seen": "2026-12-23T17:45:32.941375",
+    "total_detections": 11,
     "is_charter": false,
     "operator": null
   },
@@ -94298,11 +94300,12 @@
       "N705KC"
     ],
     "airports_visited": [
+      "SAT",
       "ELP"
     ],
     "first_seen": "2026-10-28T20:37:57.738909",
-    "last_seen": "2026-12-23T03:50:07.715255",
-    "total_detections": 2,
+    "last_seen": "2026-12-23T17:45:33.754921",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -98660,5 +98663,33 @@
     "total_detections": 1,
     "is_charter": true,
     "operator": "iAero Group"
+  },
+  "aa06b7": {
+    "icao24": "aa06b7",
+    "callsigns_seen": [
+      "Unknown"
+    ],
+    "airports_visited": [
+      "AEX"
+    ],
+    "first_seen": "2026-12-23T17:45:33.310066",
+    "last_seen": "2026-12-23T17:45:33.310066",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "a6246e": {
+    "icao24": "a6246e",
+    "callsigns_seen": [
+      "UAL1858"
+    ],
+    "airports_visited": [
+      "TUS"
+    ],
+    "first_seen": "2026-12-23T17:45:35.732647",
+    "last_seen": "2026-12-23T17:45:35.732647",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
   }
 }
