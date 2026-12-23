@@ -8728,5 +8728,146 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T03:50:06.180304",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a26b51",
+    "callsign": "AAY702",
+    "latitude": 33.3072,
+    "longitude": -111.6638,
+    "altitude_m": null,
+    "velocity_ms": 5.66,
+    "heading": 225,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.8652936200997425,
+    "bearing_from_airport": 265.58825590345134,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T03:50:06.180345",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a19e68",
+    "callsign": "AAY682",
+    "latitude": 33.2938,
+    "longitude": -111.6382,
+    "altitude_m": 449.58,
+    "velocity_ms": 65.84,
+    "heading": 315.32,
+    "vertrate": -3.25,
+    "on_ground": false,
+    "distance_from_airport_km": 2.1682562665584886,
+    "bearing_from_airport": 135.77632735357452,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T03:50:06.911924",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a36110",
+    "callsign": "ABX791",
+    "latitude": 29.5357,
+    "longitude": -98.4538,
+    "altitude_m": null,
+    "velocity_ms": 0,
+    "heading": 129.38,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.5611026808251414,
+    "bearing_from_airport": 81.82039063061075,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T03:50:07.715214",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "ac287c",
+    "callsign": "SWA1913",
+    "latitude": 31.7737,
+    "longitude": -106.4618,
+    "altitude_m": 1897.38,
+    "velocity_ms": 124.71,
+    "heading": 242.48,
+    "vertrate": 10.4,
+    "on_ground": false,
+    "distance_from_airport_km": 8.752917404978799,
+    "bearing_from_airport": 244.88623445323637,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": true,
+    "operator_name": "iAero Group",
+    "unknown_callsign": false,
+    "alerts": [
+      "CHARTER_OPERATOR:iAero Group"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T03:50:07.715255",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "a96805",
+    "callsign": "N705KC",
+    "latitude": 31.797,
+    "longitude": -106.2866,
+    "altitude_m": 1645.92,
+    "velocity_ms": 58.24,
+    "heading": 273.54,
+    "vertrate": -2.28,
+    "on_ground": false,
+    "distance_from_airport_km": 8.677145511737125,
+    "bearing_from_airport": 97.47292955211276,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
   }
 ]
