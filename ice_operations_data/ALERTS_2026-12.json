@@ -8869,5 +8869,31 @@
       "UNUSUAL_DESTINATION:AFRICA_EAST"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-23T11:00:22.994436",
+    "airport_code": "BRO",
+    "airport_name": "Brownsville South Padre",
+    "icao24": "a10231",
+    "callsign": "SKW5581",
+    "latitude": 25.9071,
+    "longitude": -97.431,
+    "altitude_m": null,
+    "velocity_ms": 3.34,
+    "heading": 56.25,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.5102979794648782,
+    "bearing_from_airport": 273.74267037704067,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
