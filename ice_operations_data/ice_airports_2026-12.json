@@ -11432,5 +11432,97 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-24T02:49:01.319528",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a1b0fb",
+    "callsign": "AAY2293",
+    "latitude": 33.2968,
+    "longitude": -111.6521,
+    "altitude_m": null,
+    "velocity_ms": 3.6,
+    "heading": 135,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.2411322246476812,
+    "bearing_from_airport": 169.66482625595472,
+    "projected_region": "MEXICO_CENTRAL_AMERICA",
+    "potential_destinations": [
+      "Mexico",
+      "Guatemala",
+      "Honduras",
+      "El Salvador"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-24T02:49:01.995755",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a822b8",
+    "callsign": "N623PS",
+    "latitude": 29.5133,
+    "longitude": -98.443,
+    "altitude_m": 381,
+    "velocity_ms": 40.46,
+    "heading": 311.39,
+    "vertrate": -2.6,
+    "on_ground": false,
+    "distance_from_airport_km": 3.4389910905103664,
+    "bearing_from_airport": 131.17221921685808,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-24T02:49:02.657039",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "0d0262",
+    "callsign": "XAFMM",
+    "latitude": 31.774,
+    "longitude": -106.2776,
+    "altitude_m": 1630.68,
+    "velocity_ms": 84.78,
+    "heading": 340.14,
+    "vertrate": -3.25,
+    "on_ground": false,
+    "distance_from_airport_km": 10.144942952847286,
+    "bearing_from_airport": 111.27034250216764,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
   }
 ]
