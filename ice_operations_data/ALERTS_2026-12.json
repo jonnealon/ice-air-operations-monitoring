@@ -9301,5 +9301,36 @@
       "UNUSUAL_DESTINATION:AFRICA_EAST"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-24T09:34:54.815663",
+    "airport_code": "ELP",
+    "airport_name": "El Paso International",
+    "icao24": "a4ce25",
+    "callsign": "AWI7480",
+    "latitude": 31.7973,
+    "longitude": -106.2873,
+    "altitude_m": 1493.52,
+    "velocity_ms": 79.41,
+    "heading": 245.1,
+    "vertrate": -0.33,
+    "on_ground": false,
+    "distance_from_airport_km": 8.607368084273094,
+    "bearing_from_airport": 97.31071671136914,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
   }
 ]
