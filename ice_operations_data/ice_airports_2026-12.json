@@ -12175,5 +12175,61 @@
       "UNKNOWN_CALLSIGN"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-25T15:52:14.901241",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "aa3d45",
+    "callsign": "N759UL",
+    "latitude": 29.5286,
+    "longitude": -98.4628,
+    "altitude_m": 304.8,
+    "velocity_ms": 40.85,
+    "heading": 121.09,
+    "vertrate": 6.5,
+    "on_ground": false,
+    "distance_from_airport_km": 0.8817601342271519,
+    "bearing_from_airport": 129.9395273666085,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-25T15:52:14.901286",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a3d890",
+    "callsign": "DAL1676",
+    "latitude": 29.5561,
+    "longitude": -98.5026,
+    "altitude_m": 251.46,
+    "velocity_ms": 63.4,
+    "heading": 131.71,
+    "vertrate": -3.58,
+    "on_ground": false,
+    "distance_from_airport_km": 4.027000892758119,
+    "bearing_from_airport": 308.1400298499535,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
