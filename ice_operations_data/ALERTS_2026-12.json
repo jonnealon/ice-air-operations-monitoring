@@ -9828,5 +9828,125 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-25T20:58:02.664528",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "abcfec",
+    "callsign": "N860MB",
+    "latitude": 33.3043,
+    "longitude": -111.5665,
+    "altitude_m": 594.36,
+    "velocity_ms": 63.35,
+    "heading": 357.21,
+    "vertrate": 0,
+    "on_ground": false,
+    "distance_from_airport_km": 8.172675332786943,
+    "bearing_from_airport": 92.7004489481103,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-25T20:58:03.178962",
+    "airport_code": "AEX",
+    "airport_name": "Alexandria International",
+    "icao24": "ac9c7b",
+    "callsign": "N911XM",
+    "latitude": 31.3149,
+    "longitude": -92.4507,
+    "altitude_m": -53.34,
+    "velocity_ms": 6.36,
+    "heading": 165.96,
+    "vertrate": -1.95,
+    "on_ground": false,
+    "distance_from_airport_km": 9.498287354696092,
+    "bearing_from_airport": 98.3734551903076,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-25T20:58:03.704943",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a9be07",
+    "callsign": "N727EX",
+    "latitude": 29.549,
+    "longitude": -98.49,
+    "altitude_m": null,
+    "velocity_ms": 49.32,
+    "heading": 120.04,
+    "vertrate": -2.93,
+    "on_ground": true,
+    "distance_from_airport_km": 2.5865197892857195,
+    "bearing_from_airport": 311.04794703115846,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-25T20:58:06.101103",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a1c5e0",
+    "callsign": "ENY3996",
+    "latitude": 32.113,
+    "longitude": -110.9333,
+    "altitude_m": null,
+    "velocity_ms": 9.26,
+    "heading": 315,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.8015277969535174,
+    "bearing_from_airport": 115.42104645287566,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
