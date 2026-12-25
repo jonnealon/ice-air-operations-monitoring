@@ -12149,5 +12149,31 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-25T08:25:45.431266",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a3621f",
+    "callsign": "Unknown",
+    "latitude": 29.5092,
+    "longitude": -98.5801,
+    "altitude_m": 228.6,
+    "velocity_ms": 8.3,
+    "heading": 7.13,
+    "vertrate": 2.6,
+    "on_ground": false,
+    "distance_from_airport_km": 10.994133336375251,
+    "bearing_from_airport": 255.70754440632066,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": true,
+    "alerts": [
+      "UNKNOWN_CALLSIGN"
+    ],
+    "is_alert": true
   }
 ]
