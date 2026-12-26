@@ -9974,5 +9974,84 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T13:51:03.350770",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a17bfe",
+    "callsign": "AAY686",
+    "latitude": 33.307,
+    "longitude": -111.6661,
+    "altitude_m": null,
+    "velocity_ms": 7.2,
+    "heading": 90,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.0797470286047064,
+    "bearing_from_airport": 265.2857884116074,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T13:51:03.350815",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a31829",
+    "callsign": "AAY703",
+    "latitude": 33.2963,
+    "longitude": -111.6444,
+    "altitude_m": null,
+    "velocity_ms": 9.26,
+    "heading": 45,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.5834482933011664,
+    "bearing_from_airport": 143.7170818707791,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T13:51:04.503453",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "ac4c44",
+    "callsign": "SWA4447",
+    "latitude": 29.5485,
+    "longitude": -98.493,
+    "altitude_m": 236.22,
+    "velocity_ms": 71.43,
+    "heading": 131.5,
+    "vertrate": -3.58,
+    "on_ground": false,
+    "distance_from_airport_km": 2.7783182236938266,
+    "bearing_from_airport": 306.25653259798247,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": true,
+    "operator_name": "iAero Group",
+    "unknown_callsign": false,
+    "alerts": [
+      "CHARTER_OPERATOR:iAero Group",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
