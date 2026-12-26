@@ -10199,5 +10199,156 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T22:30:36.618051",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "ad2ea1",
+    "callsign": "ASA494",
+    "latitude": 29.5408,
+    "longitude": -98.4526,
+    "altitude_m": 175.26,
+    "velocity_ms": 76.95,
+    "heading": 220.93,
+    "vertrate": -2.28,
+    "on_ground": false,
+    "distance_from_airport_km": 1.838601088729841,
+    "bearing_from_airport": 64.61362947494752,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T22:30:37.048694",
+    "airport_code": "BRO",
+    "airport_name": "Brownsville South Padre",
+    "icao24": "a1affd",
+    "callsign": "N208CR",
+    "latitude": 25.9134,
+    "longitude": -97.4319,
+    "altitude_m": -45.72,
+    "velocity_ms": 47.65,
+    "heading": 134.56,
+    "vertrate": -3.58,
+    "on_ground": false,
+    "distance_from_airport_km": 0.9463555166738504,
+    "bearing_from_airport": 320.72810816532274,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T22:30:38.598642",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "ac6668",
+    "callsign": "SWA2194",
+    "latitude": 32.1182,
+    "longitude": -110.9381,
+    "altitude_m": null,
+    "velocity_ms": 4.89,
+    "heading": 317.81,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.35870382676131174,
+    "bearing_from_airport": 49.46938384487322,
+    "projected_region": "AFRICA_WEST",
+    "potential_destinations": [
+      "Senegal",
+      "Guinea",
+      "Sierra Leone",
+      "Gambia"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": true,
+    "operator_name": "iAero Group",
+    "unknown_callsign": false,
+    "alerts": [
+      "CHARTER_OPERATOR:iAero Group",
+      "UNUSUAL_DESTINATION:AFRICA_WEST",
+      "VERY_CLOSE_TO_AIRPORT",
+      "HIGH_PRIORITY:Charter+Unusual_Destination"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T22:30:38.598679",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a3770f",
+    "callsign": "N322PM",
+    "latitude": 32.1257,
+    "longitude": -110.9507,
+    "altitude_m": 731.52,
+    "velocity_ms": 51.65,
+    "heading": 135,
+    "vertrate": -3.58,
+    "on_ground": false,
+    "distance_from_airport_km": 1.4025439259131534,
+    "bearing_from_airport": 319.4473145115121,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT",
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-26T22:30:38.598689",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "a339b4",
+    "callsign": "DAL1599",
+    "latitude": 32.1107,
+    "longitude": -110.933,
+    "altitude_m": null,
+    "velocity_ms": 34.98,
+    "heading": 135,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.9617443927181066,
+    "bearing_from_airport": 128.55035670846848,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]

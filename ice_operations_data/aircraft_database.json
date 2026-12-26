@@ -71,6 +71,7 @@
     "callsigns_seen": [
       "DAL886",
       "DAL998",
+      "DAL1599",
       "DAL1508"
     ],
     "airports_visited": [
@@ -78,8 +79,8 @@
       "SAT"
     ],
     "first_seen": "2026-01-26T14:10:01.838280",
-    "last_seen": "2026-10-23T12:54:33.126795",
-    "total_detections": 3,
+    "last_seen": "2026-12-26T22:30:38.598689",
+    "total_detections": 4,
     "is_charter": false,
     "operator": null
   },
@@ -10904,15 +10905,15 @@
   "a5696d": {
     "icao24": "a5696d",
     "callsigns_seen": [
-      "Unknown",
-      "N448ME"
+      "N448ME",
+      "Unknown"
     ],
     "airports_visited": [
       "SAT"
     ],
     "first_seen": "2026-02-21T18:18:10.434216",
-    "last_seen": "2026-12-26T13:51:04.503461",
-    "total_detections": 35,
+    "last_seen": "2026-12-26T22:30:36.618109",
+    "total_detections": 36,
     "is_charter": false,
     "operator": null
   },
@@ -19365,15 +19366,16 @@
     "icao24": "ac6668",
     "callsigns_seen": [
       "SWA34",
-      "SWA3276"
+      "SWA3276",
+      "SWA2194"
     ],
     "airports_visited": [
-      "SAT",
-      "TUS"
+      "TUS",
+      "SAT"
     ],
     "first_seen": "2026-02-28T00:55:26.265966",
-    "last_seen": "2026-11-14T21:36:20.689870",
-    "total_detections": 2,
+    "last_seen": "2026-12-26T22:30:38.598642",
+    "total_detections": 3,
     "is_charter": true,
     "operator": "iAero Group"
   },
@@ -75139,8 +75141,8 @@
       "BRO"
     ],
     "first_seen": "2026-07-23T19:52:16.944518",
-    "last_seen": "2026-11-16T16:32:52.262871",
-    "total_detections": 2,
+    "last_seen": "2026-12-26T22:30:37.048694",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -98911,6 +98913,34 @@
     ],
     "first_seen": "2026-12-26T18:30:24.601595",
     "last_seen": "2026-12-26T18:30:24.601595",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "ad2ea1": {
+    "icao24": "ad2ea1",
+    "callsigns_seen": [
+      "ASA494"
+    ],
+    "airports_visited": [
+      "SAT"
+    ],
+    "first_seen": "2026-12-26T22:30:36.618051",
+    "last_seen": "2026-12-26T22:30:36.618051",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "a3770f": {
+    "icao24": "a3770f",
+    "callsigns_seen": [
+      "N322PM"
+    ],
+    "airports_visited": [
+      "TUS"
+    ],
+    "first_seen": "2026-12-26T22:30:38.598679",
+    "last_seen": "2026-12-26T22:30:38.598679",
     "total_detections": 1,
     "is_charter": false,
     "operator": null
