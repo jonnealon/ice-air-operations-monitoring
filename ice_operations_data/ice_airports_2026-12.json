@@ -14383,5 +14383,36 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-29T08:34:56.130821",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a3971c",
+    "callsign": "N330PH",
+    "latitude": 29.5185,
+    "longitude": -98.4791,
+    "altitude_m": 251.46,
+    "velocity_ms": 36.66,
+    "heading": 85.17,
+    "vertrate": -0.33,
+    "on_ground": false,
+    "distance_from_airport_km": 1.9113742358051962,
+    "bearing_from_airport": 208.0323682753542,
+    "projected_region": "MEXICO_CENTRAL_AMERICA",
+    "potential_destinations": [
+      "Mexico",
+      "Guatemala",
+      "Honduras",
+      "El Salvador"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
