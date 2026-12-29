@@ -14414,5 +14414,144 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-29T16:50:53.593328",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "aa25d9",
+    "callsign": "CXK162",
+    "latitude": 33.3289,
+    "longitude": -111.6778,
+    "altitude_m": 548.64,
+    "velocity_ms": 30.15,
+    "heading": 154.75,
+    "vertrate": -2.93,
+    "on_ground": false,
+    "distance_from_airport_km": 3.187055259507466,
+    "bearing_from_airport": 317.30684750407715,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-29T16:50:53.593374",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "ad2dff",
+    "callsign": "CXK675",
+    "latitude": 33.3012,
+    "longitude": -111.6413,
+    "altitude_m": 670.56,
+    "velocity_ms": 34.61,
+    "heading": 131.99,
+    "vertrate": 3.9,
+    "on_ground": false,
+    "distance_from_airport_km": 1.426934049462422,
+    "bearing_from_airport": 120.88655348794543,
+    "projected_region": "CARIBBEAN",
+    "potential_destinations": [
+      "Haiti",
+      "Dominican Republic",
+      "Jamaica"
+    ],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-29T16:50:54.298510",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "ab15a5",
+    "callsign": "N813MS",
+    "latitude": 29.5462,
+    "longitude": -98.4902,
+    "altitude_m": 182.88,
+    "velocity_ms": 64.85,
+    "heading": 131.78,
+    "vertrate": -3.9,
+    "on_ground": false,
+    "distance_from_airport_km": 2.409720868920725,
+    "bearing_from_airport": 305.16186928002617,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-29T16:50:54.298546",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a78304",
+    "callsign": "N583WC",
+    "latitude": 29.5462,
+    "longitude": -98.49,
+    "altitude_m": 198.12,
+    "velocity_ms": 52.08,
+    "heading": 132.2,
+    "vertrate": -4.55,
+    "on_ground": false,
+    "distance_from_airport_km": 2.3939544649734823,
+    "bearing_from_airport": 305.42800806976715,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "DESCENDING_NEAR_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-29T16:50:56.178647",
+    "airport_code": "TUS",
+    "airport_name": "Tucson International",
+    "icao24": "ab1c04",
+    "callsign": "AAL1014",
+    "latitude": 32.1183,
+    "longitude": -110.9395,
+    "altitude_m": null,
+    "velocity_ms": 6.43,
+    "heading": 315,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.2819938710846586,
+    "bearing_from_airport": 30.004932346244118,
+    "projected_region": "EASTERN_EUROPE",
+    "potential_destinations": [
+      "Romania",
+      "Moldova",
+      "Ukraine"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:EASTERN_EUROPE",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
