@@ -12124,5 +12124,61 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-30T10:01:01.503280",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "ad563d",
+    "callsign": "NASH47",
+    "latitude": 33.3159,
+    "longitude": -111.6573,
+    "altitude_m": null,
+    "velocity_ms": 6.43,
+    "heading": 317.81,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.9358678520476458,
+    "bearing_from_airport": 343.8877252254238,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-30T10:01:01.503324",
+    "airport_code": "AZA",
+    "airport_name": "Mesa Gateway (Phoenix)",
+    "icao24": "a3f798",
+    "callsign": "N355CF",
+    "latitude": 33.3517,
+    "longitude": -111.6362,
+    "altitude_m": 426.72,
+    "velocity_ms": 2.57,
+    "heading": 180,
+    "vertrate": -1.3,
+    "on_ground": false,
+    "distance_from_airport_km": 5.160143455697543,
+    "bearing_from_airport": 19.19783453033216,
+    "projected_region": "SOUTH_ASIA",
+    "potential_destinations": [
+      "Bangladesh",
+      "Myanmar",
+      "Nepal"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:SOUTH_ASIA"
+    ],
+    "is_alert": true
   }
 ]
