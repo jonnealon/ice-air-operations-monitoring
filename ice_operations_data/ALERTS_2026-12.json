@@ -12902,5 +12902,95 @@
       "DESCENDING_NEAR_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-31T11:42:12.852075",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a4d9a7",
+    "callsign": "UPS780",
+    "latitude": 29.5364,
+    "longitude": -98.4542,
+    "altitude_m": null,
+    "velocity_ms": 1.54,
+    "heading": 42.19,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.5361256913297936,
+    "bearing_from_airport": 78.74537187680727,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-31T11:42:12.852128",
+    "airport_code": "SAT",
+    "airport_name": "San Antonio International",
+    "icao24": "a40455",
+    "callsign": "UPS312",
+    "latitude": 29.5357,
+    "longitude": -98.4538,
+    "altitude_m": null,
+    "velocity_ms": 0.51,
+    "heading": 129.38,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 1.5611026808251414,
+    "bearing_from_airport": 81.82039063061075,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST",
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
+  },
+  {
+    "timestamp": "2026-12-31T11:42:13.286378",
+    "airport_code": "BRO",
+    "airport_name": "Brownsville South Padre",
+    "icao24": "a2d2eb",
+    "callsign": "ENY3916",
+    "latitude": 25.9087,
+    "longitude": -97.4305,
+    "altitude_m": null,
+    "velocity_ms": 3.34,
+    "heading": 2.81,
+    "vertrate": null,
+    "on_ground": true,
+    "distance_from_airport_km": 0.5053949226798321,
+    "bearing_from_airport": 294.6652597525398,
+    "projected_region": "UNKNOWN",
+    "potential_destinations": [],
+    "unusual_destination": false,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "VERY_CLOSE_TO_AIRPORT"
+    ],
+    "is_alert": true
   }
 ]
