@@ -25805,12 +25805,12 @@
       "VAR624"
     ],
     "airports_visited": [
-      "AZA",
-      "TUS"
+      "TUS",
+      "AZA"
     ],
     "first_seen": "2026-03-05T23:32:12.816515",
-    "last_seen": "2026-04-14T23:33:24.962128",
-    "total_detections": 4,
+    "last_seen": "2026-12-31T03:45:29.687479",
+    "total_detections": 5,
     "is_charter": false,
     "operator": null
   },
@@ -29059,20 +29059,21 @@
   "a5d5ae": {
     "icao24": "a5d5ae",
     "callsigns_seen": [
-      "SWA1560",
       "SWA1771",
+      "SWA1360",
+      "SWA4514",
+      "SWA1560",
       "SWA4582",
       "SWA4212",
-      "Unknown",
-      "SWA1360"
+      "Unknown"
     ],
     "airports_visited": [
       "TUS",
       "SAT"
     ],
     "first_seen": "2026-03-09T05:14:32.738778",
-    "last_seen": "2026-08-18T04:58:00.970851",
-    "total_detections": 6,
+    "last_seen": "2026-12-31T03:45:29.687421",
+    "total_detections": 7,
     "is_charter": true,
     "operator": "iAero Group"
   },
@@ -95393,8 +95394,8 @@
       "ELP"
     ],
     "first_seen": "2026-11-10T11:26:47.587561",
-    "last_seen": "2026-12-30T10:01:03.066723",
-    "total_detections": 5,
+    "last_seen": "2026-12-31T03:45:28.630341",
+    "total_detections": 6,
     "is_charter": false,
     "operator": null
   },
@@ -98225,15 +98226,15 @@
   "a36110": {
     "icao24": "a36110",
     "callsigns_seen": [
-      "ABX791",
-      "ABX789"
+      "ABX789",
+      "ABX791"
     ],
     "airports_visited": [
       "SAT"
     ],
     "first_seen": "2026-12-19T01:46:09.908905",
-    "last_seen": "2026-12-23T03:50:06.911924",
-    "total_detections": 3,
+    "last_seen": "2026-12-31T03:45:27.934734",
+    "total_detections": 4,
     "is_charter": false,
     "operator": null
   },
@@ -99314,6 +99315,34 @@
     ],
     "first_seen": "2026-12-30T23:00:55.826732",
     "last_seen": "2026-12-30T23:00:55.826732",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "a6d6d9": {
+    "icao24": "a6d6d9",
+    "callsigns_seen": [
+      "GRB368"
+    ],
+    "airports_visited": [
+      "SAT"
+    ],
+    "first_seen": "2026-12-31T03:45:27.934786",
+    "last_seen": "2026-12-31T03:45:27.934786",
+    "total_detections": 1,
+    "is_charter": false,
+    "operator": null
+  },
+  "a05d92": {
+    "icao24": "a05d92",
+    "callsigns_seen": [
+      "UCA4309"
+    ],
+    "airports_visited": [
+      "BRO"
+    ],
+    "first_seen": "2026-12-31T03:45:28.288993",
+    "last_seen": "2026-12-31T03:45:28.288993",
     "total_detections": 1,
     "is_charter": false,
     "operator": null
