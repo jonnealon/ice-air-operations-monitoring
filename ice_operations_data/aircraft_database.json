@@ -1628,8 +1628,8 @@
       "AZA"
     ],
     "first_seen": "2026-02-11T18:10:35.994336",
-    "last_seen": "2026-11-24T16:36:06.015786",
-    "total_detections": 115,
+    "last_seen": "2026-12-31T19:09:43.889404",
+    "total_detections": 116,
     "is_charter": false,
     "operator": null
   },
@@ -1827,12 +1827,12 @@
       "NDU379"
     ],
     "airports_visited": [
-      "TUS",
-      "AZA"
+      "AZA",
+      "TUS"
     ],
     "first_seen": "2026-02-11T22:00:35.640742",
-    "last_seen": "2026-12-19T23:37:20.592647",
-    "total_detections": 101,
+    "last_seen": "2026-12-31T19:09:43.889424",
+    "total_detections": 102,
     "is_charter": false,
     "operator": null
   },
@@ -2091,15 +2091,15 @@
   "a9c62b": {
     "icao24": "a9c62b",
     "callsigns_seen": [
-      "Unknown",
-      "NDU729"
+      "NDU729",
+      "Unknown"
     ],
     "airports_visited": [
       "AZA"
     ],
     "first_seen": "2026-02-12T15:11:01.325732",
-    "last_seen": "2026-11-20T18:53:16.138540",
-    "total_detections": 102,
+    "last_seen": "2026-12-31T19:09:43.889364",
+    "total_detections": 103,
     "is_charter": false,
     "operator": null
   },
@@ -4298,12 +4298,12 @@
       "NDU706"
     ],
     "airports_visited": [
-      "TUS",
-      "AZA"
+      "AZA",
+      "TUS"
     ],
     "first_seen": "2026-02-14T17:52:46.241809",
-    "last_seen": "2026-12-30T02:54:16.092909",
-    "total_detections": 82,
+    "last_seen": "2026-12-31T19:09:43.889429",
+    "total_detections": 83,
     "is_charter": false,
     "operator": null
   },
@@ -5999,8 +5999,8 @@
       "SAT"
     ],
     "first_seen": "2026-02-16T20:59:23.412557",
-    "last_seen": "2026-12-30T23:00:56.195216",
-    "total_detections": 37,
+    "last_seen": "2026-12-31T19:09:44.737132",
+    "total_detections": 38,
     "is_charter": false,
     "operator": null
   },
@@ -12131,16 +12131,16 @@
   "a3b595": {
     "icao24": "a3b595",
     "callsigns_seen": [
-      "Unknown",
       "N338XA",
-      "JNX38"
+      "JNX38",
+      "Unknown"
     ],
     "airports_visited": [
       "AZA"
     ],
     "first_seen": "2026-02-22T16:53:19.954620",
-    "last_seen": "2026-12-20T22:02:47.799206",
-    "total_detections": 44,
+    "last_seen": "2026-12-31T19:09:43.889418",
+    "total_detections": 45,
     "is_charter": false,
     "operator": null
   },
@@ -26369,14 +26369,16 @@
   "a2bec7": {
     "icao24": "a2bec7",
     "callsigns_seen": [
-      "SWA37"
+      "SWA37",
+      "SWA1165"
     ],
     "airports_visited": [
+      "SAT",
       "TUS"
     ],
     "first_seen": "2026-03-06T17:56:31.184957",
-    "last_seen": "2026-03-06T17:56:31.184957",
-    "total_detections": 1,
+    "last_seen": "2026-12-31T19:09:44.737099",
+    "total_detections": 2,
     "is_charter": true,
     "operator": "iAero Group"
   },
@@ -63640,17 +63642,19 @@
   "ac2bd6": {
     "icao24": "ac2bd6",
     "callsigns_seen": [
-      "ASH3983",
       "ASH6252",
-      "ASH6250"
+      "ASH6250",
+      "ASH3983",
+      "Unknown"
     ],
     "airports_visited": [
       "ELP",
-      "SAT"
+      "SAT",
+      "TUS"
     ],
     "first_seen": "2026-04-30T22:39:13.504500",
-    "last_seen": "2026-09-24T19:33:46.922346",
-    "total_detections": 3,
+    "last_seen": "2026-12-31T19:09:46.999896",
+    "total_detections": 4,
     "is_charter": false,
     "operator": null
   },
@@ -66056,15 +66060,16 @@
   "a80329": {
     "icao24": "a80329",
     "callsigns_seen": [
-      "SKW5385",
-      "SKW5962"
+      "SKW5962",
+      "SKW5433",
+      "SKW5385"
     ],
     "airports_visited": [
       "TUS"
     ],
     "first_seen": "2026-05-10T21:36:32.915800",
-    "last_seen": "2026-08-20T06:22:36.210820",
-    "total_detections": 2,
+    "last_seen": "2026-12-31T19:09:46.999928",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
@@ -70190,8 +70195,8 @@
       "AZA"
     ],
     "first_seen": "2026-06-06T02:32:37.795066",
-    "last_seen": "2026-12-18T19:05:05.469741",
-    "total_detections": 15,
+    "last_seen": "2026-12-31T19:09:43.889412",
+    "total_detections": 16,
     "is_charter": false,
     "operator": null
   },
@@ -85878,8 +85883,8 @@
       "MFE"
     ],
     "first_seen": "2026-08-23T14:11:24.537596",
-    "last_seen": "2026-08-26T11:21:15.605633",
-    "total_detections": 2,
+    "last_seen": "2026-12-31T19:09:46.145562",
+    "total_detections": 3,
     "is_charter": false,
     "operator": null
   },
