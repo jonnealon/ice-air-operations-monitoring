@@ -448,5 +448,36 @@
       "VERY_CLOSE_TO_AIRPORT"
     ],
     "is_alert": true
+  },
+  {
+    "timestamp": "2027-01-02T09:42:23.682192",
+    "airport_code": "AEX",
+    "airport_name": "Alexandria International",
+    "icao24": "a93ad8",
+    "callsign": "N694PA",
+    "latitude": 31.3474,
+    "longitude": -92.4432,
+    "altitude_m": 30.48,
+    "velocity_ms": 21.19,
+    "heading": 209.05,
+    "vertrate": -2.6,
+    "on_ground": false,
+    "distance_from_airport_km": 10.34845570422195,
+    "bearing_from_airport": 77.58336012304255,
+    "projected_region": "AFRICA_EAST",
+    "potential_destinations": [
+      "Eritrea",
+      "Somalia",
+      "Ethiopia",
+      "Kenya"
+    ],
+    "unusual_destination": true,
+    "is_charter_operator": false,
+    "operator_name": null,
+    "unknown_callsign": false,
+    "alerts": [
+      "UNUSUAL_DESTINATION:AFRICA_EAST"
+    ],
+    "is_alert": true
   }
 ]
